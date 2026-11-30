@@ -4,34 +4,34 @@ Caricamento prezzi carburanti: https://www.mimit.gov.it/it/prezzo-medio-carburan
 Errore carburante: Message: timeout: Timed out receiving message from renderer: -0.002
   (Session info: chrome=158.0.8127.36)
 Stacktrace:
-#0 0x60c3be2aff7a <unknown>
-#1 0x60c3bdaa3935 <unknown>
-#2 0x60c3bda936dd <unknown>
-#3 0x60c3bda9344e <unknown>
-#4 0x60c3bda91a2c <unknown>
-#5 0x60c3bda91faf <unknown>
-#6 0x60c3bda9d5e6 <unknown>
-#7 0x60c3bdaae830 <unknown>
-#8 0x60c3bdab466b <unknown>
-#9 0x60c3bda928c7 <unknown>
-#10 0x60c3bda925e8 <unknown>
-#11 0x60c3bdaae6f3 <unknown>
-#12 0x60c3bdb2133d <unknown>
-#13 0x60c3bdadbc27 <unknown>
-#14 0x60c3bdadaf3e <unknown>
-#15 0x60c3bdadba11 <unknown>
-#16 0x60c3be27192c <unknown>
-#17 0x60c3be27016b <unknown>
-#18 0x60c3be25ae15 <unknown>
-#19 0x60c3be270d9a <unknown>
-#20 0x60c3be2432d9 <unknown>
-#21 0x60c3be299648 <unknown>
-#22 0x60c3be2997e5 <unknown>
-#23 0x60c3be2ae812 <unknown>
-#24 0x718fdceabdeb <unknown>
-#25 0x718fdcf3f4dc <unknown>
+#0 0x5b2fb2cd1f7a <unknown>
+#1 0x5b2fb24c5935 <unknown>
+#2 0x5b2fb24b56dd <unknown>
+#3 0x5b2fb24b544e <unknown>
+#4 0x5b2fb24b3a2c <unknown>
+#5 0x5b2fb24b3faf <unknown>
+#6 0x5b2fb24bf5e6 <unknown>
+#7 0x5b2fb24d0830 <unknown>
+#8 0x5b2fb24d666b <unknown>
+#9 0x5b2fb24b48c7 <unknown>
+#10 0x5b2fb24b45e8 <unknown>
+#11 0x5b2fb24d06f3 <unknown>
+#12 0x5b2fb254333d <unknown>
+#13 0x5b2fb24fdc27 <unknown>
+#14 0x5b2fb24fcf3e <unknown>
+#15 0x5b2fb24fda11 <unknown>
+#16 0x5b2fb2c9392c <unknown>
+#17 0x5b2fb2c9216b <unknown>
+#18 0x5b2fb2c7ce15 <unknown>
+#19 0x5b2fb2c92d9a <unknown>
+#20 0x5b2fb2c652d9 <unknown>
+#21 0x5b2fb2cbb648 <unknown>
+#22 0x5b2fb2cbb7e5 <unknown>
+#23 0x5b2fb2cd0812 <unknown>
+#24 0x7c433aeabdeb <unknown>
+#25 0x7c433af3f4dc <unknown>
 
-Caricamento API Menu via Selenium: https://www.menuchiaro.it/greenlife/it/Menu/GetMenu/MTA5OTg3XzEwOTk4Nw%3d%3d?utenzaId=QURVTFRJ&dataInizio=2026-11-27T22:00:00.000Z&dataFine=2026-12-04T22:00:00.000Z
+Caricamento API Menu via Selenium: https://www.menuchiaro.it/greenlife/it/Menu/GetMenu/MTA5OTg3XzEwOTk4Nw%3d%3d?utenzaId=QURVTFRJ&dataInizio=2026-11-28T22:00:00.000Z&dataFine=2026-12-05T22:00:00.000Z
 Caricamento via Selenium fallito (Extra data: line 1 column 5 (char 4)). Avvio recupero parallelo tramite proxy...
 Avvio test di 30 proxy in parallelo...
 Errore mensa: Impossibile recuperare il menu sia direttamente che tramite proxy paralleli.
