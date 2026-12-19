@@ -1,36 +1,36 @@
 === Mensa Greenlife & MIMIT Fuel Scraper ===
 Avvio del browser headless...
 Caricamento prezzi carburanti: https://www.mimit.gov.it/it/prezzo-medio-carburanti/regioni
-Errore carburante: Message: timeout: Timed out receiving message from renderer: 13.277
+Errore carburante: Message: timeout: Timed out receiving message from renderer: 13.655
   (Session info: chrome=159.0.8154.58)
 Stacktrace:
-#0 0x559761857eca <unknown>
-#1 0x55976105d275 <unknown>
-#2 0x55976104cecd <unknown>
-#3 0x55976104cc3e <unknown>
-#4 0x55976104b1db <unknown>
-#5 0x55976104b75f <unknown>
-#6 0x559761057026 <unknown>
-#7 0x559761068290 <unknown>
-#8 0x55976104c097 <unknown>
-#9 0x55976104bdb8 <unknown>
-#10 0x55976106815d <unknown>
-#11 0x5597610dac31 <unknown>
-#12 0x559761096617 <unknown>
-#13 0x55976109592f <unknown>
-#14 0x559761096401 <unknown>
-#15 0x55976181228c <unknown>
-#16 0x55976181a40b <unknown>
-#17 0x5597618035e5 <unknown>
-#18 0x55976181b03e <unknown>
-#19 0x5597617eb389 <unknown>
-#20 0x5597618425a8 <unknown>
-#21 0x559761842749 <unknown>
-#22 0x559761856562 <unknown>
-#23 0x7ff8ba8abf2b <unknown>
-#24 0x7ff8ba93f65c <unknown>
+#0 0x563d79a80eca <unknown>
+#1 0x563d79286275 <unknown>
+#2 0x563d79275ecd <unknown>
+#3 0x563d79275c3e <unknown>
+#4 0x563d792741db <unknown>
+#5 0x563d7927475f <unknown>
+#6 0x563d79280026 <unknown>
+#7 0x563d79291290 <unknown>
+#8 0x563d79275097 <unknown>
+#9 0x563d79274db8 <unknown>
+#10 0x563d7929115d <unknown>
+#11 0x563d79303c31 <unknown>
+#12 0x563d792bf617 <unknown>
+#13 0x563d792be92f <unknown>
+#14 0x563d792bf401 <unknown>
+#15 0x563d79a3b28c <unknown>
+#16 0x563d79a4340b <unknown>
+#17 0x563d79a2c5e5 <unknown>
+#18 0x563d79a4403e <unknown>
+#19 0x563d79a14389 <unknown>
+#20 0x563d79a6b5a8 <unknown>
+#21 0x563d79a6b749 <unknown>
+#22 0x563d79a7f562 <unknown>
+#23 0x7f82c88abf2b <unknown>
+#24 0x7f82c893f65c <unknown>
 
-Caricamento API Menu via Selenium: https://www.menuchiaro.it/greenlife/it/Menu/GetMenu/MTA5OTg3XzEwOTk4Nw%3d%3d?utenzaId=QURVTFRJ&dataInizio=2026-12-16T22:00:00.000Z&dataFine=2026-12-23T22:00:00.000Z
+Caricamento API Menu via Selenium: https://www.menuchiaro.it/greenlife/it/Menu/GetMenu/MTA5OTg3XzEwOTk4Nw%3d%3d?utenzaId=QURVTFRJ&dataInizio=2026-12-17T22:00:00.000Z&dataFine=2026-12-24T22:00:00.000Z
 Caricamento via Selenium fallito (Extra data: line 1 column 5 (char 4)). Avvio recupero parallelo tramite proxy...
 Avvio test di 30 proxy in parallelo...
 Errore mensa: Impossibile recuperare il menu sia direttamente che tramite proxy paralleli.
