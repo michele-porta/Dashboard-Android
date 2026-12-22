@@ -1,37 +1,37 @@
 === Mensa Greenlife & MIMIT Fuel Scraper ===
 Avvio del browser headless...
 Caricamento prezzi carburanti: https://www.mimit.gov.it/it/prezzo-medio-carburanti/regioni
-Errore carburante: Message: timeout: Timed out receiving message from renderer: 14.009
+Errore carburante: Message: timeout: Timed out receiving message from renderer: 13.682
   (Session info: chrome=159.0.8154.58)
 Stacktrace:
-#0 0x55abf3876eca <unknown>
-#1 0x55abf307c275 <unknown>
-#2 0x55abf306becd <unknown>
-#3 0x55abf306bc3e <unknown>
-#4 0x55abf306a1db <unknown>
-#5 0x55abf306a75f <unknown>
-#6 0x55abf3076026 <unknown>
-#7 0x55abf3087290 <unknown>
-#8 0x55abf306b097 <unknown>
-#9 0x55abf306adb8 <unknown>
-#10 0x55abf308715d <unknown>
-#11 0x55abf30f9c31 <unknown>
-#12 0x55abf30b5617 <unknown>
-#13 0x55abf30b492f <unknown>
-#14 0x55abf30b5401 <unknown>
-#15 0x55abf383128c <unknown>
-#16 0x55abf383940b <unknown>
-#17 0x55abf38225e5 <unknown>
-#18 0x55abf383a03e <unknown>
-#19 0x55abf380a389 <unknown>
-#20 0x55abf38615a8 <unknown>
-#21 0x55abf3861749 <unknown>
-#22 0x55abf3875562 <unknown>
-#23 0x7fa8a24abf2b <unknown>
-#24 0x7fa8a253f65c <unknown>
+#0 0x5568e2aefeca <unknown>
+#1 0x5568e22f5275 <unknown>
+#2 0x5568e22e4ecd <unknown>
+#3 0x5568e22e4c3e <unknown>
+#4 0x5568e22e31db <unknown>
+#5 0x5568e22e375f <unknown>
+#6 0x5568e22ef026 <unknown>
+#7 0x5568e2300290 <unknown>
+#8 0x5568e22e4097 <unknown>
+#9 0x5568e22e3db8 <unknown>
+#10 0x5568e230015d <unknown>
+#11 0x5568e2372c31 <unknown>
+#12 0x5568e232e617 <unknown>
+#13 0x5568e232d92f <unknown>
+#14 0x5568e232e401 <unknown>
+#15 0x5568e2aaa28c <unknown>
+#16 0x5568e2ab240b <unknown>
+#17 0x5568e2a9b5e5 <unknown>
+#18 0x5568e2ab303e <unknown>
+#19 0x5568e2a83389 <unknown>
+#20 0x5568e2ada5a8 <unknown>
+#21 0x5568e2ada749 <unknown>
+#22 0x5568e2aee562 <unknown>
+#23 0x7f76604abf2b <unknown>
+#24 0x7f766053f65c <unknown>
 
-Caricamento API Menu via Selenium: https://www.menuchiaro.it/greenlife/it/Menu/GetMenu/MTA5OTg3XzEwOTk4Nw%3d%3d?utenzaId=QURVTFRJ&dataInizio=2026-12-19T22:00:00.000Z&dataFine=2026-12-26T22:00:00.000Z
-Caricamento via Selenium fallito (Expecting value: line 1 column 1 (char 0)). Avvio recupero parallelo tramite proxy...
+Caricamento API Menu via Selenium: https://www.menuchiaro.it/greenlife/it/Menu/GetMenu/MTA5OTg3XzEwOTk4Nw%3d%3d?utenzaId=QURVTFRJ&dataInizio=2026-12-20T22:00:00.000Z&dataFine=2026-12-27T22:00:00.000Z
+Caricamento via Selenium fallito (Extra data: line 1 column 5 (char 4)). Avvio recupero parallelo tramite proxy...
 Avvio test di 30 proxy in parallelo...
 Errore mensa: Impossibile recuperare il menu sia direttamente che tramite proxy paralleli.
 Caricamento tariffe Octopus: https://octopusenergy.it/offerta/tariffe
